@@ -1,0 +1,48 @@
+# --- Build ve Derleme Çıktıları ---
+_Debug/
+Compiled/
+dist/
+build/
+
+# --- Cache ---
+AudioCache/
+.cache/
+
+# --- Kullanıcı Ayarları ---
+Game.agf.user
+*.crm.user
+
+# --- Yedekler ---
+Game.agf.bak
+backup_acsprset.spr
+
+# --- Memory Dump ---
+*.dmp
+
+# --- Geçici Dosyalar ---
+~aclzw.tmp
+game28.dta
+*.exe
+*.tmp
+
+# --- Log Dosyaları ---
+warnings.log
+*.log
+
+# --- Node.js ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- Ortam Dosyaları ---
+.env
+.env.local
+.env.*.local
+
+# --- Docker ---
+*.pid
+*.sock
+
+# --- Sistem Dosyaları ---
+.DS_Store
+Thumbs.db
